@@ -69,4 +69,6 @@ ORDER BY
   resource.labels.instance_id
 LIMIT 1000;
 
+
   
+<img width="1536" height="1024" alt="60acef5b-8491-4665-bb7f-c2e603dc81cf" src="https://github.com/user-attachments/assets/2be43d56-8ab6-44dd-ab3f-f5721984fd3c" />
